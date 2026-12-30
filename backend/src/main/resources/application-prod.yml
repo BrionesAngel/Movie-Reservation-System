@@ -1,7 +1,7 @@
 # application-prod.yml
 spring:
   datasource:
-    url: ${DB_URL}
+    url: jdbc:postgresql://postgres:5432/${DB_NAME}
     username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
 
