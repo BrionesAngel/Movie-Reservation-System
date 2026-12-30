@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:17
-    container_name: anzus-postgres
+    container_name: movies-postgres
     restart: always
     environment:
       POSTGRES_DB: ${DB_NAME}
@@ -41,4 +41,4 @@ services:
 volumes:
   postgres_data:
     external: true
-    name: anzus_postgres_data
+    name: movies_postgres_data
